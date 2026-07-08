@@ -1,0 +1,21 @@
+
+> lsa-apparel-website@1.0.0 dev
+> astro dev --host 127.0.0.1 --port 4321
+
+[2m18:25:43[22m [34m[types][39m Generated [2m2ms[22m
+[2m18:25:43[22m [34m[content][39m Syncing content
+[2m18:25:43[22m [34m[content][39m Synced content
+[2m18:25:43[22m [34m[vite][39m Re-optimizing dependencies because vite config has changed
+[33m[1m18:25:43[22m [WARN] [vite][39m Failed to resolve dependency: [36mastro > cssesc[39m, present in client 'optimizeDeps.include'
+[33m[1m18:25:43[22m [WARN] [vite][39m Failed to resolve dependency: [36mastro > aria-query[39m, present in client 'optimizeDeps.include'
+[33m[1m18:25:43[22m [WARN] [vite][39m Failed to resolve dependency: [36mastro > axobject-query[39m, present in client 'optimizeDeps.include'
+[2m18:25:43[22m [34m[vite][39m Port 4321 is in use, trying another one...
+[2m18:25:43[22m [34m[vite][39m Port 4322 is in use, trying another one...
+[2m18:25:43[22m [34m[vite][39m Port 4323 is in use, trying another one...
+
+[42m[1m astro [22m[49m [32mv5.18.2[39m [2mready in[22m 323 [2mms[22m
+
+[2m┃[22m Local    [36mhttp://127.0.0.1:4324/[39m
+
+[2m18:25:43[22m [32mwatching for file change[2m18:30:[2m18:30:34[22m [34m[watch][39m dist - Copy/index.html
+ [34m[watch][39m dist - Copy/index.html

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LS Apparel | Custom Jerseys & Apparel</title>
+    <meta
+      name="description"
+      content="LS Apparel creates custom jerseys and apparel for teams, events, and everyday wear. Browse selected designs, sizing charts, event photos, and contact details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="LS Apparel home">
+        <span class="brand-mark">LSA</span>
+        <span>LS Apparel</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#sizing">Sizing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a
+        class="ig-button"
+        href="https://www.instagram.com/lsapparel_24?igsh=MTh6aDVwMDh4cW1pNQ=="
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media">
+          <img src="assets/products/product-01.png" alt="LS Apparel jersey design" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Custom jersey and apparel studio</p>
+          <h1>LS Apparel</h1>
+          <p class="tagline">Elevate your style, not your budget.</p>
+          <p class="hero-copy">
+            A selected showcase of jerseys and clothes designed for teams,
+            campus clubs, event crews, and community groups.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#products">View Collection</a>
+            <a
+              class="secondary-action"
+              href="https://www.instagram.com/lsapparel_24?igsh=MTh6aDVwMDh4cW1pNQ=="
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Message on Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-strip" aria-label="Business highlights">
+        <div>
+          <span>Showcase</span>
+          <strong>Selected Work</strong>
+        </div>
+        <div>
+          <span>Made For</span>
+          <strong>Teams & Events</strong>
+        </div>
+        <div>
+          <span>Style</span>
+          <strong>Sport / Street / Custom</strong>
+        </div>
+      </section>
+
+      <section class="section" id="products">
+        <div class="section-heading">
+          <p class="eyebrow">Selected designs</p>
+          <h2>Jerseys & Clothes</h2>
+          <p>
+            Browse LSA design samples for custom jerseys and apparel. Click any
+            item to see a larger preview with close-up views.
+          </p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="instagram-showcase">
+          <div>
+            <p class="eyebrow">More on Instagram</p>
+            <h3>LSA has many more completed designs.</h3>
+            <p>
+              This website only shows part of the collection. Visit Instagram to
+              see more jerseys, polos, event apparel, and real customer updates.
+            </p>
+          </div>
+          <div class="instagram-preview" aria-label="Instagram preview">
+            <img src="assets/products/product-09.png" alt="LS Apparel Instagram design preview" loading="lazy" />
+            <img src="assets/products/product-18.png" alt="LS Apparel Instagram apparel preview" loading="lazy" />
+            <img src="assets/events/event-01.png" alt="LS Apparel Instagram event preview" loading="lazy" />
+          </div>
+          <a
+            class="primary-action"
+            href="https://www.instagram.com/lsapparel_24?igsh=MTh6aDVwMDh4cW1pNQ=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open @lsapparel_24
+          </a>
+        </div>
+      </section>
+
+      <section class="section split-section" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About us</p>
+          <h2>Affordable custom apparel with a clean team look.</h2>
+          <p>
+            LS Apparel is built for customers who want sharp jerseys and clothes
+            without pushing the budget too high. We focus on custom looks for
+            sports teams, clubs, school groups, events, and casual wear.
+          </p>
+          <p>
+            The style is direct, bold, and easy to wear: strong contrast,
+            confident graphics, and product-first presentation so customers can
+            choose the right design quickly.
+          </p>
+        </div>
+        <div class="contact-card">
+          <img src="assets/brand/business-card.png" alt="LS Apparel business card" />
+        </div>
+      </section>
+
+      <section class="section dark-band" id="sizing">
+        <div class="section-heading">
+          <p class="eyebrow">Fit guide</p>
+          <h2>Sizing Charts</h2>
+          <p>Use these references to choose the best size before ordering.</p>
+        </div>
+        <div class="image-scroll" id="sizingGrid"></div>
+        <div class="price-list-block">
+          <div class="section-heading">
+            <p class="eyebrow">Order guide</p>
+            <h2>Price List</h2>
+            <p>Refer to these price list images when planning your jersey, polo, or apparel order.</p>
+          </div>
+          <div class="price-list-grid" id="priceListGrid"></div>
+        </div>
+      </section>
+
+      <section class="section dark-band" id="gallery">
+        <div class="section-heading">
+          <p class="eyebrow">Real moments</p>
+          <h2>Event Photos</h2>
+          <p>Photos from LSA apparel in action.</p>
+        </div>
+        <div class="event-grid" id="eventGrid"></div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact us</p>
+          <h2>Ready to order?</h2>
+          <p>
+            Send your design idea, quantity, sizes, and deadline. We will help
+            you turn it into a clean jersey or apparel design.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="tel:+60198825804">019-882 5804 (Lukhman)</a>
+          <a href="tel:+60126856370">012-685 6370 (Syahmi)</a>
+          <a href="mailto:lsapparel2024@gmail.com">lsapparel2024@gmail.com</a>
+          <a
+            href="https://www.instagram.com/lsapparel_24?igsh=MTh6aDVwMDh4cW1pNQ=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @lsapparel_24 on Instagram
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>LS Apparel</span>
+      <span>Elevate your style, not your budget.</span>
+    </footer>
+
+    <div class="product-modal" data-product-modal hidden>
+      <div class="modal-backdrop" data-modal-close></div>
+      <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button type="button" class="modal-close" data-modal-close aria-label="Close product viewer">x</button>
+        <div class="modal-gallery">
+          <img data-modal-main src="" alt="" />
+          <div class="modal-closeups">
+            <div class="closeup-frame closeup-frame--top">
+              <img data-modal-closeup-one src="" alt="" />
+            </div>
+            <div class="closeup-frame closeup-frame--bottom">
+              <img data-modal-closeup-two src="" alt="" />
+            </div>
+            <div class="closeup-frame closeup-frame--third">
+              <img data-modal-closeup-three src="" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="modal-copy">
+          <p class="eyebrow">Close-up preview</p>
+          <h2 id="modalTitle">LSA Drop</h2>
+          <p data-modal-type>Team jersey design</p>
+          <div class="modal-portfolio-row">
+            <strong>Portfolio preview</strong>
+            <span>See more LSA work on Instagram</span>
+          </div>
+          <p class="hd-note">Click any image to open the original HD file.</p>
+          <a
+            class="primary-action"
+            href="https://www.instagram.com/lsapparel_24?igsh=MTh6aDVwMDh4cW1pNQ=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View more on Instagram
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

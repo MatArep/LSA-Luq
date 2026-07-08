@@ -1,0 +1,24 @@
+
+> lsa-apparel-website@1.0.0 dev
+> astro dev --host 127.0.0.1 --port 4322
+
+[2m14:28:34[22m [34m[types][39m Generated [2m2ms[22m
+[2m14:28:34[22m [34m[content][39m Syncing content
+[2m14:28:34[22m [34m[content][39m Astro config changed
+[2m14:28:34[22m [34m[content][39m Clearing content store
+[2m14:28:34[22m [34m[content][39m Synced content
+[2m14:28:34[22m [34m[vite][39m Re-optimizing dependencies because vite config has changed
+
+[42m[1m astro [22m[49m [32mv5.18.2[39m [2mready in[22m 495 [2mms[22m
+
+[2m┃[22m Local    [36mhttp://127.0.0.1:4322/[39m
+
+[2m14:28:35[22m [32mwatching for file changes...[39m
+[2m14:28:47[22m [34m[200][39m / [2m28ms[22m
+[2m14:30:20[22m [34m[200][39m / [2m7ms[22m
+[2m14:35:33[22m [34m[200][39m / [2m51ms[22m
+[2m14:44:27[22m [34m[200][39m / [2m8ms[22m
+[2m14:49:56[22m [34m[200][39m / [2m10ms[22m
+[2m14:51:01[22m [34m[watch][39m index.html
+[2m14:51:04[22m [34m[watch][39m index.html
+[2m18:30:34[22m [34m[watch][39m dist - Copy/index.html
